@@ -4,7 +4,7 @@ version = "0.3.14"
 edition = "2026"
 
 [dependencies]
-gramide = { git = "https://github.com/O6lvl4/gramide", tag = "v0.2.12" }
+gramide = { git = "https://github.com/O6lvl4/gramide", tag = "v0.2.13" }
 gramide_javascript = { git = "https://github.com/O6lvl4/gramide-javascript", tag = "v0.3.14" }
 
 [trust]
